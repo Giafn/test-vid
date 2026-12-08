@@ -1,0 +1,33 @@
+# Build & render outputs
+out/*
+!out/words.json
+*.mp4
+*.mov
+*.mkv
+*.webm
+poster.jpg
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+.pytest_cache/
+
+# Node
+node_modules/
+npm-debug.log*
+
+# OS & Editors
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+*~
+.vscode/
+.idea/
+
+# Environment
+.env
+.env.*
